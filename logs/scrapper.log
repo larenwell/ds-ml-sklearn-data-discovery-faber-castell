@@ -116,3 +116,65 @@
 2025-04-23 12:43:44,111 - scrapper - INFO - 💰 After pricing logic: 610 rows
 2025-04-23 12:43:44,113 - scrapper - INFO - 🔍 After filtering 'boli': 246 rows
 2025-04-23 12:43:44,118 - scrapper - INFO - ✅ Scraping complete. Data saved to data/raw/scrapper/20250423_bolis.csv
+2025-04-29 10:46:28,562 - scrapper - INFO - 🚀 Starting full scraping pipeline
+2025-04-29 10:46:32,685 - scrapper - INFO - 🛒 Scraping Metro
+2025-04-29 10:46:32,690 - scrapper - INFO - Fetching products from 0 to 20
+2025-04-29 10:46:34,983 - scrapper - INFO - Fetching products from 21 to 41
+2025-04-29 10:46:37,035 - scrapper - INFO - Fetching products from 42 to 62
+2025-04-29 10:46:39,061 - scrapper - INFO - Fetching products from 63 to 83
+2025-04-29 10:46:41,136 - scrapper - INFO - Fetching products from 84 to 104
+2025-04-29 10:46:43,115 - scrapper - INFO - Fetching products from 105 to 125
+2025-04-29 10:46:45,219 - scrapper - INFO - Fetching products from 126 to 146
+2025-04-29 10:46:47,387 - scrapper - INFO - Fetching products from 147 to 167
+2025-04-29 10:46:49,324 - scrapper - INFO - Fetching products from 168 to 188
+2025-04-29 10:46:49,790 - scrapper - INFO - No more products found. Ending pagination.
+2025-04-29 10:46:49,790 - scrapper - INFO - Total products fetched: 150
+2025-04-29 10:46:49,792 - scrapper - INFO - 🛍️ Scraping Wong
+2025-04-29 10:46:49,792 - scrapper - INFO - Fetching products from 0 to 20
+2025-04-29 10:46:52,410 - scrapper - INFO - Fetching products from 21 to 41
+2025-04-29 10:46:54,641 - scrapper - INFO - Fetching products from 42 to 62
+2025-04-29 10:46:56,861 - scrapper - INFO - Fetching products from 63 to 83
+2025-04-29 10:46:58,963 - scrapper - INFO - Fetching products from 84 to 104
+2025-04-29 10:47:01,088 - scrapper - INFO - Fetching products from 105 to 125
+2025-04-29 10:47:03,365 - scrapper - INFO - Fetching products from 126 to 146
+2025-04-29 10:47:05,530 - scrapper - INFO - Fetching products from 147 to 167
+2025-04-29 10:47:07,757 - scrapper - INFO - Fetching products from 168 to 188
+2025-04-29 10:47:10,149 - scrapper - INFO - Fetching products from 189 to 209
+2025-04-29 10:47:10,428 - scrapper - INFO - No more products found. Ending pagination.
+2025-04-29 10:47:10,429 - scrapper - INFO - Total products fetched: 173
+2025-04-29 10:47:10,431 - scrapper - INFO - 📚 Scraping Plaza Vea
+2025-04-29 10:47:10,431 - scrapper - INFO - Fetching products from 0 to 20
+2025-04-29 10:47:13,074 - scrapper - INFO - Fetching products from 21 to 41
+2025-04-29 10:47:15,170 - scrapper - INFO - Fetching products from 42 to 62
+2025-04-29 10:47:17,369 - scrapper - INFO - Fetching products from 63 to 83
+2025-04-29 10:47:19,586 - scrapper - INFO - Fetching products from 84 to 104
+2025-04-29 10:47:21,813 - scrapper - INFO - Fetching products from 105 to 125
+2025-04-29 10:47:23,941 - scrapper - INFO - Fetching products from 126 to 146
+2025-04-29 10:47:25,946 - scrapper - INFO - Fetching products from 147 to 167
+2025-04-29 10:47:28,095 - scrapper - INFO - Fetching products from 168 to 188
+2025-04-29 10:47:30,723 - scrapper - INFO - Fetching products from 189 to 209
+2025-04-29 10:47:32,975 - scrapper - INFO - Fetching products from 210 to 230
+2025-04-29 10:47:35,081 - scrapper - INFO - Fetching products from 231 to 251
+2025-04-29 10:47:37,206 - scrapper - INFO - Fetching products from 252 to 272
+2025-04-29 10:47:39,440 - scrapper - INFO - Fetching products from 273 to 293
+2025-04-29 10:47:41,653 - scrapper - INFO - Fetching products from 294 to 314
+2025-04-29 10:47:43,866 - scrapper - INFO - Fetching products from 315 to 335
+2025-04-29 10:47:46,060 - scrapper - INFO - Fetching products from 336 to 356
+2025-04-29 10:47:48,636 - scrapper - INFO - Fetching products from 357 to 377
+2025-04-29 10:47:50,812 - scrapper - INFO - Fetching products from 378 to 398
+2025-04-29 10:47:52,961 - scrapper - INFO - Fetching products from 399 to 419
+2025-04-29 10:47:55,072 - scrapper - INFO - Fetching products from 420 to 440
+2025-04-29 10:47:57,017 - scrapper - INFO - Fetching products from 441 to 461
+2025-04-29 10:47:59,034 - scrapper - INFO - Fetching products from 462 to 482
+2025-04-29 10:48:01,197 - scrapper - INFO - Fetching products from 483 to 503
+2025-04-29 10:48:01,463 - scrapper - INFO - No more products found. Ending pagination.
+2025-04-29 10:48:01,463 - scrapper - INFO - Total products fetched: 476
+2025-04-29 10:48:26,913 - scrapper - INFO - 📦 Scraping Tailoy
+2025-04-29 10:48:26,917 - scrapper - INFO - 🔎 Scraping Tailoy started
+2025-04-29 10:48:27,764 - scrapper - INFO - ✅ Scraped 163 products from Tailoy
+2025-04-29 10:48:34,973 - scrapper - INFO - 🤖 Processing the data
+2025-04-29 10:48:34,992 - scrapper - INFO - 🗂️  Combined shape: 962 rows, 8 columns
+2025-04-29 10:50:48,230 - scrapper - INFO - 🧹 After deduplication: 816 rows
+2025-04-29 10:52:11,674 - scrapper - INFO - 💰 After pricing logic: 772 rows
+2025-04-29 10:52:39,291 - scrapper - INFO - 🔍 After filtering 'boli': 347 rows
+2025-04-29 10:52:42,772 - scrapper - INFO - ✅ Scraping complete. Data saved to data/raw/scrapper/20250429_bolis.csv
